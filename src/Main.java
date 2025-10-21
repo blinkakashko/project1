@@ -1,4 +1,3 @@
-
 void main() {
-    IO.println(String.format("Григорьева Елизавета"));
+  IO.println(String.format("Григорьева Елизавета"));
 }
